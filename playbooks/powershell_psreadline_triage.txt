@@ -1,0 +1,2 @@
+• Windows OS hosts: Windows.System.Powershell.PSReadline
+• Windows OS hosts: Windows.EventLogs.EvtxHunter(4104)

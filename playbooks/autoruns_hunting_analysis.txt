@@ -1,0 +1,2 @@
+• Windows OS hosts: Windows.Sysinternals.Autoruns
+• Linux OS hosts: Custom.Linux.System.Autoruns
